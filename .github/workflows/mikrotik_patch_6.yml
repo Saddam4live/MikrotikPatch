@@ -54,6 +54,7 @@ env:
 jobs:
   Set_Variables:
     runs-on: ubuntu-22.04
+    environment: env
     outputs:
       BUILD_TIME: ${{ steps.set_vars.outputs.BUILD_TIME }}
       RELEASE: ${{ steps.set_vars.outputs.RELEASE }}
